@@ -1,0 +1,14 @@
+{
+  "name": "tdedetd-utils",
+  "version": "1.0.0",
+  "description": "some utils",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc"
+  },
+  "author": "tdedetd",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  }
+}
