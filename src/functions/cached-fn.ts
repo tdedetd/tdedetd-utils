@@ -1,4 +1,4 @@
-function cachedFn<
+export function cachedFn<
   Fn extends (...args: any) => any,
 >(fn: Fn): (...args: Parameters<Fn>) => ReturnType<Fn> {
   const records: [Parameters<Fn>, ReturnType<Fn>][] = [];
